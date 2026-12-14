@@ -1,4 +1,4 @@
-const BASE = import.meta.env.VITE_API_URL || "http://localhost:5000/api/v1";
+const BASE = "https://agentconnect-ai-63cm.onrender.com/" || "http://localhost:5000/api/v1";
 export async function api(path, options = {}) {
   const response = await fetch(`${BASE}${path}`, {
     ...options, headers: { "Content-Type": "application/json", ...(options.headers || {}) }
