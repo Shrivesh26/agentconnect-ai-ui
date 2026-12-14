@@ -1,4 +1,4 @@
-const BASE = "https://agentconnect-ai-63cm.onrender.com";
+const BASE = "https://agentconnect-ai-63cm.onrender.com/api/v1";
 export async function api(path, options = {}) {
   const response = await fetch(`${BASE}${path}`, {
     ...options, headers: { "Content-Type": "application/json", ...(options.headers || {}) }
